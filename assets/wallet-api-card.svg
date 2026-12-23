@@ -1,0 +1,48 @@
+<svg width="860" height="176" viewBox="0 0 860 176" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Featured Project: WALLET API">
+  <defs>
+    <linearGradient id="walletBg" x1="0" y1="0" x2="860" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#121622"/>
+      <stop offset="60%" stop-color="#171429"/>
+      <stop offset="100%" stop-color="#141F1E"/>
+    </linearGradient>
+    <linearGradient id="walletBorder" x1="0" y1="0" x2="860" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B4FF39"/>
+      <stop offset="50%" stop-color="#FF4DA6"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="858" height="174" rx="20" fill="url(#walletBg)" stroke="url(#walletBorder)" stroke-width="1.6" stroke-opacity="0.75"/>
+
+  <!-- Left icon box -->
+  <rect x="30" y="34" width="60" height="60" rx="16" fill="#1C2333" stroke="#B4FF39" stroke-opacity="0.5"/>
+  <rect x="44" y="51" width="32" height="24" rx="5" stroke="#B4FF39" stroke-width="2.2"/>
+  <path d="M44 59H76" stroke="#FF4DA6" stroke-width="2"/>
+  <circle cx="67" cy="66" r="2.5" fill="#B4FF39"/>
+
+  <!-- Status pill -->
+  <rect x="110" y="34" width="114" height="24" rx="12" fill="#2B1525" stroke="#FF4DA6" stroke-opacity="0.55"/>
+  <circle cx="126" cy="46" r="3.5" fill="#FF4DA6"/>
+  <text x="136" y="50" fill="#F9A8D4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.2" font-weight="700" letter-spacing="0.6">IN PROGRESS</text>
+
+  <!-- Project Title -->
+  <text x="110" y="88" fill="#FFFFFF" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="28" font-weight="800" letter-spacing="-0.4">WALLET API</text>
+  <text x="278" y="86" fill="#94A3B8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">Backend_Python / Fase2 / wallet_api</text>
+
+  <!-- Honest Description -->
+  <text x="30" y="120" fill="#CBD5E1" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="14">Active backend API workspace — currently initialized with modular config &amp; settings scaffolding.</text>
+
+  <!-- Tech pills -->
+  <rect x="30" y="134" width="84" height="24" rx="12" fill="#1A2233" stroke="#2D374E"/>
+  <text x="72" y="150" text-anchor="middle" fill="#B4FF39" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">Python</text>
+
+  <rect x="122" y="134" width="90" height="24" rx="12" fill="#1A2233" stroke="#2D374E"/>
+  <text x="167" y="150" text-anchor="middle" fill="#FF4DA6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">FastAPI</text>
+
+  <rect x="220" y="134" width="112" height="24" rx="12" fill="#1A2233" stroke="#2D374E"/>
+  <text x="276" y="150" text-anchor="middle" fill="#C084FC" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">PostgreSQL</text>
+
+  <!-- Right CTA -->
+  <rect x="694" y="54" width="136" height="40" rx="12" fill="#B4FF39"/>
+  <text x="762" y="79" text-anchor="middle" fill="#0B0E14" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="13" font-weight="800">View Code →</text>
+</svg>

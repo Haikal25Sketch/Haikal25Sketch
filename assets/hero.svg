@@ -1,0 +1,76 @@
+<svg width="860" height="260" viewBox="0 0 860 260" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Haikal's 2026 Developer Wrapped">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="860" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0E14"/>
+      <stop offset="55%" stop-color="#111524"/>
+      <stop offset="100%" stop-color="#171226"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B4FF39"/>
+      <stop offset="50%" stop-color="#FF4DA6"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="48" y1="90" x2="620" y2="160" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#E5E7EB"/>
+      <stop offset="100%" stop-color="#B4FF39"/>
+    </linearGradient>
+    <radialGradient id="glowLime" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 40) rotate(135) scale(260 220)">
+      <stop offset="0%" stop-color="#B4FF39" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#B4FF39" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowPink" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(140 230) rotate(-15) scale(300 180)">
+      <stop offset="0%" stop-color="#FF4DA6" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#FF4DA6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowPurple" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(650 220) rotate(180) scale(280 200)">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect width="860" height="260" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="860" height="260" fill="url(#bg)"/>
+    <rect width="860" height="260" fill="url(#grid)"/>
+    <rect width="860" height="260" fill="url(#glowLime)"/>
+    <rect width="860" height="260" fill="url(#glowPink)"/>
+    <rect width="860" height="260" fill="url(#glowPurple)"/>
+    <rect width="860" height="4" fill="url(#accentLine)"/>
+
+    <!-- Decorative right-side rings -->
+    <circle cx="775" cy="135" r="88" stroke="#A855F7" stroke-opacity="0.22" stroke-width="1.5"/>
+    <circle cx="775" cy="135" r="64" stroke="#FF4DA6" stroke-opacity="0.25" stroke-width="1.5" stroke-dasharray="8 6"/>
+    <circle cx="775" cy="135" r="40" fill="#131724" stroke="#B4FF39" stroke-opacity="0.65" stroke-width="2"/>
+    <text x="775" y="131" text-anchor="middle" fill="#B4FF39" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700">2026</text>
+    <text x="775" y="149" text-anchor="middle" fill="#9CA3AF" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="1.4">WRAP</text>
+
+    <!-- Status pill -->
+    <rect x="44" y="34" width="214" height="28" rx="14" fill="#171D2C" stroke="#B4FF39" stroke-opacity="0.45"/>
+    <circle cx="62" cy="48" r="4.5" fill="#B4FF39"/>
+    <text x="76" y="52" fill="#E5E7EB" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="0.8">GITHUB WRAPPED · 2026</text>
+
+    <!-- Title -->
+    <text x="44" y="114" fill="url(#titleGrad)" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="40" font-weight="800" letter-spacing="-0.8">Haikal&apos;s 2026</text>
+    <text x="44" y="160" fill="url(#accentLine)" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="40" font-weight="800" letter-spacing="-0.8">Developer Wrapped</text>
+
+    <!-- Subtitle -->
+    <text x="44" y="194" fill="#CBD5E1" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="16" font-weight="500">Aspiring Python Backend Developer · Building APIs with Python &amp; FastAPI</text>
+
+    <!-- Bottom pills -->
+    <rect x="44" y="212" width="160" height="26" rx="13" fill="#181F30" stroke="#2D374E"/>
+    <text x="124" y="229" text-anchor="middle" fill="#B4FF39" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">@Haikal25Sketch</text>
+
+    <rect x="214" y="212" width="150" height="26" rx="13" fill="#181F30" stroke="#2D374E"/>
+    <text x="289" y="229" text-anchor="middle" fill="#FF4DA6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">Python · Go</text>
+
+    <rect x="374" y="212" width="190" height="26" rx="13" fill="#181F30" stroke="#2D374E"/>
+    <text x="469" y="229" text-anchor="middle" fill="#C084FC" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">FastAPI · PostgreSQL</text>
+  </g>
+  <rect x="0.75" y="0.75" width="858.5" height="258.5" rx="21.25" stroke="#283148" stroke-width="1.5"/>
+</svg>
