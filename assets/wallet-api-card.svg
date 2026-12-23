@@ -26,7 +26,7 @@
   <text x="136" y="50" fill="#F9A8D4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.2" font-weight="700" letter-spacing="0.6">IN PROGRESS</text>
 
   <!-- Project Title -->
-  <text x="110" y="88" fill="#FFFFFF" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="28" font-weight="800" letter-spacing="-0.4">WALLET API</text>
+  <text x="110" y="88" fill="#FFFFFF" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="28" font-weight="800" letter-spacing="-0.4">wallet_app</text>
   <text x="278" y="86" fill="#94A3B8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">Backend_Python / Fase2 / wallet_api</text>
 
   <!-- Honest Description -->
