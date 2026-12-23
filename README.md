@@ -59,8 +59,8 @@
 ### 🚀 Featured Project
 
 <div align="center">
-  <a href="https://github.com/Haikal25Sketch/Backend_Python/tree/master/Fase2/wallet_api">
-    <img src="./assets/wallet-api-card.svg" alt="Featured Project: WALLET API inside Backend_Python" width="100%" />
+  <a href="https://github.com/Haikal25Sketch/Projek_Coding/tree/main/wallet_app">
+    <img src="./assets/wallet-api-card.svg" alt="Featured Project: wallet_app inside Projek_Coding" width="100%" />
   </a>
 </div>
 
